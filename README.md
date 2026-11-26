@@ -13,6 +13,20 @@
 
 <br />
 
+<a href="https://raw.githubusercontent.com/filan214/procedural-21700-cell-loop/main/deliver/cell21700_master.mp4">
+  <img src="board/preview.gif" alt="21700 Energy Cell Inspection Loop — 9.6s seamless preview (click for full 1080p MP4 with audio)" width="300" />
+</a>
+
+<br />
+
+[![Watch Master MP4](https://img.shields.io/badge/%E2%96%B6%20Master%20MP4-1080%C3%971920%20CRF%2015%20%2810.1%20MB%29-111827?style=for-the-badge)](https://raw.githubusercontent.com/filan214/procedural-21700-cell-loop/main/deliver/cell21700_master.mp4)
+[![Watch IG MP4](https://img.shields.io/badge/%E2%96%B6%20IG%20MP4-16%20Mb%2Fs%202--Pass%20%2818.3%20MB%29-1F2937?style=for-the-badge)](https://raw.githubusercontent.com/filan214/procedural-21700-cell-loop/main/deliver/cell21700_ig.mp4)
+[![Watch Clean MP4](https://img.shields.io/badge/%E2%96%B6%20Clean%20MP4-HUD--Free%20Plate%20%289.4%20MB%29-374151?style=for-the-badge)](https://raw.githubusercontent.com/filan214/procedural-21700-cell-loop/main/deliver/cell21700_clean.mp4)
+
+*9.600 s seamless optical loop · Click the preview or buttons above for full-resolution H.264 MP4s with 48 kHz stereo audio ([`deliver/cell21700_master.mp4`](deliver/cell21700_master.mp4))*
+
+<br />
+
 <table>
   <tr>
     <td align="center" width="20%">
