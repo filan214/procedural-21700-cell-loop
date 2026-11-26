@@ -1,0 +1,55 @@
+{
+  "label_regions": 3186,
+  "median_detail_correlation": 0.9914,
+  "fifth_percentile_detail_correlation": 0.986,
+  "lowest": [
+    [
+      0.9635,
+      153,
+      "probe state",
+      "SOLID"
+    ],
+    [
+      0.9651,
+      31,
+      "clock label",
+      "SIM TIME"
+    ],
+    [
+      0.9663,
+      149,
+      "probe state",
+      "GLASS"
+    ],
+    [
+      0.9693,
+      153,
+      "clock label",
+      "SIM TIME"
+    ],
+    [
+      0.9697,
+      152,
+      "probe state",
+      "SOLID"
+    ],
+    [
+      0.9698,
+      37,
+      "probe state",
+      "SOLID"
+    ],
+    [
+      0.9702,
+      152,
+      "clock label",
+      "SIM TIME"
+    ],
+    [
+      0.9705,
+      145,
+      "probe state",
+      "FIELD"
+    ]
+  ]
+}

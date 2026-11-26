@@ -1,0 +1,8 @@
+{
+  "frame": 240,
+  "batch_recomposite_identical": true,
+  "raw_16bit_pixels_differing": 298097,
+  "composite_rms_8bit": 0.558615416120583,
+  "composite_99th_percentile_max_channel": 3.0,
+  "composite_pixels_within_two_levels_pct": 98.67558834876543
+}

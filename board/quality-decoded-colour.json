@@ -1,0 +1,23 @@
+{
+  "ig": {
+    "checked_frames": 288,
+    "prealarm_red_pixels": 0,
+    "frames_with_red": [],
+    "green_pixels": 0,
+    "frames_with_green": []
+  },
+  "master": {
+    "checked_frames": 288,
+    "prealarm_red_pixels": 0,
+    "frames_with_red": [],
+    "green_pixels": 0,
+    "frames_with_green": []
+  },
+  "clean": {
+    "checked_frames": 288,
+    "prealarm_red_pixels": 0,
+    "frames_with_red": [],
+    "green_pixels": 0,
+    "frames_with_green": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "rate": 48000,
+  "samples": 460800,
+  "integrated_LUFS": -14.02,
+  "true_peak_dBTP": -1.51,
+  "mono_LUFS": -16.94,
+  "mono_dBTP": -1.61,
+  "stereo_correlation": 0.9957769871142846,
+  "data_dB_relative_to_main": -17.635110467052467
+}

@@ -1,0 +1,11 @@
+{
+  "server": {
+    "name": "MCP for Blender",
+    "title": null,
+    "version": "1.30.0",
+    "websiteUrl": null,
+    "icons": null
+  },
+  "tools": 10,
+  "scene": "Scene '21700 | Optical and thermal inspection' | 1 camera, 3 light, 26 mesh | active Crown / overhead card | selected Crown / overhead card | mode OBJECT\nD:\\TUGAS\\C Path\\Portfolio\\Blender\\1\\deliver\\21700.blend | engine CYCLES | frames 0-287 (now 178) at 30 fps | 1080x1920 | camera Inspection camera | HDRI none | unit scale 1.0\n\nShowing 4 of 30 (name | type):\nKey / long white strip | light\nEdge / silver strip | light\nCrown / overhead card | light\nInspection camera | camera\n... 26 more. Narrow with query= or root=, or raise limit."
+}

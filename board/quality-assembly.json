@@ -1,0 +1,29 @@
+{
+  "boundary_spread_jumps_px": {
+    "0": 0.0,
+    "12": 0.0,
+    "54": 0.00011539501042534539,
+    "90": 0.0,
+    "132": 0.0,
+    "168": 0.0,
+    "216": 0.1927628512296451,
+    "246": 8.852105736423255e-06,
+    "270": 0.37012783009555505
+  },
+  "largest_jump_px": 0.37012783009555505,
+  "loop_box_edge_deltas_px": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "reassembly_largest_increase_px": 0.0,
+  "track_max_temperature_error_C": 5.38240209380092e-06,
+  "maximum_before_frame222_C": 59.7,
+  "first_over_60": 222,
+  "peak_frame": 240,
+  "peak_C": 95.0,
+  "reference_C": 132,
+  "ptc_ring_at_234": 90.0,
+  "all_recovered_at_269_C": 32.5
+}

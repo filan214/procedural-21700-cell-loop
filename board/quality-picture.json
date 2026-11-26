@@ -1,0 +1,38 @@
+{
+  "prealarm_red_pixels_sum": 0,
+  "prealarm_red_pixels_max": 0,
+  "green_pixels_max": 0,
+  "opposing_flash_pairs_max_per_30_frames": 1,
+  "qualifying_luminance_changes": [
+    [
+      12,
+      -1,
+      0.8023
+    ],
+    [
+      270,
+      1,
+      0.7949
+    ]
+  ],
+  "raster_box_at_1pct_alpha": [
+    [
+      159,
+      345,
+      923,
+      1436
+    ],
+    [
+      159,
+      344,
+      923,
+      1437
+    ]
+  ],
+  "raster_box_edge_deltas_px": [
+    0,
+    1,
+    0,
+    1
+  ]
+}

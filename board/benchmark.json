@@ -1,0 +1,14 @@
+{
+  "blender": "5.2.1 LTS",
+  "backend": "OPTIX",
+  "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "seconds": 3.8810492000193335,
+  "samples": 128,
+  "denoiser": "OPTIX",
+  "view": "Khronos PBR Neutral",
+  "pixels": [
+    540,
+    960
+  ],
+  "cube_equivalent_minutes": 83.8306627204176
+}
